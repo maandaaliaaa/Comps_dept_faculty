@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Computer Engineering Department</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            margin:0;
+            background-color:#eeeeee;
+        }
+
+        header{
+            background-color:#1f4e79;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        nav{
+            background-color:#333;
+            padding:12px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+        }
+
+        section{
+            background:white;
+            margin:15px;
+            padding:15px;
+            border:1px solid gray;
+        }
+
+        h2{
+            color:#1f4e79;
+        }
+
+        .faculty{
+            border:1px solid gray;
+            padding:10px;
+            margin:10px 0;
+        }
+
+        button{
+            padding:10px;
+            background-color:#1f4e79;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background-color:#163a5a;
+        }
+
+        footer{
+            background-color:#333;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Computer Engineering Department</h1>
+        <p>Official Department Website</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#faculty">Faculty</a>
+        <a href="#labs">Labs</a>
+        <a href="#syllabus">Syllabus</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#placements">Placements</a>
+    </nav>
+
+    <section id="about">
+
+        <h2>About Department</h2>
+
+        <p>
+            The Computer Engineering Department provides quality education in
+            programming, software development, networking, databases and
+            emerging technologies. Students regularly participate in technical
+            events, workshops, hackathons and project competitions.
+        </p>
+
+    </section>
+
+    <section id="faculty">
+
+        <h2>Faculty Members</h2>
+
+        <div class="faculty">
+            <h3>Dr. Rajesh Sharma</h3>
+            <p>Head of Department</p>
+            <p>Experience: 18 Years</p>
+        </div>
+
+        <div class="faculty">
+            <h3>Prof. Priya Patel</h3>
+            <p>Assistant Professor</p>
+            <p>Experience: 10 Years</p>
+        </div>
+
+        <div class="faculty">
+            <h3>Prof. Amit Kumar</h3>
+            <p>Assistant Professor</p>
+            <p>Experience: 8 Years</p>
+        </div>
+
+    </section>
+
+    <section id="labs">
+
+        <h2>Laboratories</h2>
+
+        <ul>
+            <li>Programming Laboratory</li>
+            <li>Database Management Laboratory</li>
+            <li>Computer Networks Laboratory</li>
+            <li>Operating Systems Laboratory</li>
+            <li>Artificial Intelligence Laboratory</li>
+        </ul>
+
+    </section>
+
+    <section id="syllabus">
+
+        <h2>Syllabus</h2>
+
+        <h3>Semester III</h3>
+        <ul>
+            <li>Data Structures</li>
+            <li>Object Oriented Programming</li>
+            <li>Database Management Systems</li>
+        </ul>
+
+        <h3>Semester IV</h3>
+        <ul>
+            <li>Java Programming</li>
+            <li>Operating Systems</li>
+            <li>Computer Networks</li>
+        </ul>
+
+    </section>
+
+    <section id="achievements">
+
+        <h2>Achievements</h2>
+
+        <ul>
+            <li>NBA Accredited Department</li>
+            <li>95% Placement Record</li>
+            <li>Smart India Hackathon Participation</li>
+            <li>National Level Coding Competition Winners</li>
+            <li>100+ Student Projects Completed</li>
+        </ul>
+
+    </section>
+
+    <section id="placements">
+
+        <h2>Placement Statistics</h2>
+
+        <p>Click the button below to view placement details.</p>
+
+        <button onclick="showPlacement()">
+            Show Placement Details
+        </button>
+
+        <p id="result"></p>
+
+    </section>
+
+    <footer>
+        <p>© <span id="year"></span> Computer Engineering Department</p>
+    </footer>
+
+    <script>
+
+        function showPlacement()
+        {
+            document.getElementById("result").innerHTML =
+            "<b>Placement Rate:</b> 95% <br><br>" +
+            "<b>Highest Package:</b> ₹18 LPA <br><br>" +
+            "<b>Average Package:</b> ₹6 LPA <br><br>" +
+            "<b>Top Recruiters:</b> TCS, Infosys, Capgemini, Wipro";
+        }
+
+        document.getElementById("year").innerHTML =
+        new Date().getFullYear();
+
+    </script>
+
+</body>
+</html>
